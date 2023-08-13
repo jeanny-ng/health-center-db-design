@@ -18,8 +18,9 @@ GO
    CÀI ĐẶT INDEX
 ****************************************************************************************************************************************************************************/
 
-CREATE INDEX IDX_TenBN ON BenhNhan(TenBN);
-
+CREATE INDEX IDX_HoTenBN ON BenhNhan(HoBN,TenDemBN,TenBN);
+CREATE INDEX IDX_SDTBN ON BenhNhan(SDT);
+CREATE INDEX IDX_HoTenNV ON NhanVien(HoNV,TenDemNV,TenNV);
 
 
 /***************************************************************************************************************************************************************************
