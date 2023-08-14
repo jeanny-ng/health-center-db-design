@@ -19,8 +19,15 @@ GO
 ****************************************************************************************************************************************************************************/
 
 CREATE INDEX IDX_HoTenBN ON BenhNhan(HoBN,TenDemBN,TenBN);
-CREATE INDEX IDX_SDTBN ON BenhNhan(SDT);
-CREATE INDEX IDX_HoTenNV ON NhanVien(HoNV,TenDemNV,TenNV);
+CREATE INDEX IDX_ThoiGianKham ON LichKham(GioKham,NgayKham);
+CREATE INDEX IDX_MaBS_LK ON LichKham(MaBS);
+CREATE INDEX IDX_MaBN_LK ON LichKham(MaBN);
+CREATE INDEX IDX_MaBN_DT ON DonThuoc(MaBN);
+CREATE INDEX IDX_MaBS_DT ON DonThuoc(MaBS);
+CREATE INDEX IDX_TongTien ON DonThuoc(TongTien);
+CREATE INDEX IDX_LoaiThuoc ON Thuoc(LoaiThuoc);
+CREATE INDEX IDX_MaDon ON CTDonThuoc(MaDon);
+CREATE INDEX IDX_MaThuoc ON CTDonThuoc(MaThuoc);
 
 
 /***************************************************************************************************************************************************************************
@@ -28,12 +35,16 @@ CREATE INDEX IDX_HoTenNV ON NhanVien(HoNV,TenDemNV,TenNV);
 ****************************************************************************************************************************************************************************/
 
 sp_helpindex BenhNhan
+sp_helpindex NhanVien
+sp_helpindex LichKham
+sp_helpindex Thuoc
 
 /***************************************************************************************************************************************************************************
    KIỂM THỬ VỚI INDEX
 ****************************************************************************************************************************************************************************/
+
 DECLARE @Counter INT = 1;
-DECLARE @NumPatients INT = 6000;
+DECLARE @NumPatients INT = 11116000;
 
 WHILE @Counter <= @NumPatients
 BEGIN
@@ -55,6 +66,23 @@ BEGIN
   SET @Counter = @Counter + 1;
 END;
 
+
+DECLARE @i INT = 1;
+WHILE @i <= 1000
+BEGIN
+    INSERT INTO DonThuoc (NgayTao, TrieuChung, TongTien, TinhTrang, PhuongThucTT, DichVu, MaBN, MaBS)
+    VALUES (DATEADD(day, @i, GETDATE()), 'Triệu chứng ' + CAST(@i AS NVARCHAR(10)) , @i * 1000, 'Đã khám', 'Tiền mặt', 'Dịch vụ ' + CAST(@i AS NVARCHAR(10)), 1, 1);
+    SET @i = @i + 1;
+END;
+
+DECLARE @lk INT = 1;
+WHILE @lk <= 1000
+BEGIN
+    INSERT INTO LichKham (GioKham, NgayKham, TrangThai, MaBS, MaBN)
+    VALUES (DATEADD(hour, @lk, GETDATE()), DATEADD(day, @lk, GETDATE()), 'Đang chờ', 1, 1);
+    SET @lk = @lk + 1;
+END;
+
 SET STATISTICS TIME ON
 
 SELECT * FROM BenhNhan WHERE TenBN LIKE '%500'
@@ -65,5 +93,8 @@ SET STATISTICS TIME OFF
    XÓA INDEX
 ****************************************************************************************************************************************************************************/
 
-DROP INDEX IDX_TenBN
+DROP INDEX IDX_HoTenBN ON BenhNhan;
+DROP INDEX IDX_SDTBN ON BenhNhan;
+DROP INDEX IDX_ThoiGianKham ON LichKham;
+
 
