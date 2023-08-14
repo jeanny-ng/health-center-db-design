@@ -18,8 +18,7 @@ Last updated : [13/08/2023]
 DECLARE @sql NVARCHAR(MAX) = N'';
 
 SELECT @sql += N'ALTER TABLE ' + QUOTENAME(OBJECT_SCHEMA_NAME(parent_object_id)) + '.' + QUOTENAME(OBJECT_NAME(parent_object_id)) +
-    ' DROP CONSTRAINT ' + QUOTENAME(name) + ';
-'
+    ' DROP CONSTRAINT ' + QUOTENAME(name) + ';'
 FROM sys.foreign_keys
 WHERE parent_object_id IN (SELECT object_id FROM sys.tables WHERE type = 'U');
 

@@ -60,17 +60,17 @@ EXEC sp_GioKham '11:30'
     Mô tả: Thủ tục lưu trữ này được sử dụng để thêm thông tin bệnh nhân vào bảng 'BenhNhan'.
     
     Tham số:
-        @HoBN NVARCHAR(20) - Họ của bệnh nhân.
-        @TenDemBN NVARCHAR(20) - Tên đệm của bệnh nhân.
-        @TenBN NVARCHAR(20) - Tên của bệnh nhân.
-        @GioiTinhBN NCHAR(3) - Giới tính của bệnh nhân.
-        @NgaySinhBN DATE - Ngày sinh của bệnh nhân.
-        @Email VARCHAR(50) - Địa chỉ email của bệnh nhân.
-        @SDT CHAR(10) - Số điện thoại của bệnh nhân.
-        @SoNha NVARCHAR(20) - Số nhà của địa chỉ bệnh nhân.
-        @Duong NVARCHAR(50) - Tên đường của địa chỉ bệnh nhân.
-        @Quan NVARCHAR(30) - Quận của địa chỉ bệnh nhân.
-        @ThanhPho NVARCHAR(30) - Thành phố của địa chỉ bệnh nhân.
+    @HoBN NVARCHAR(20) - Họ của bệnh nhân.
+    @TenDemBN NVARCHAR(20) - Tên đệm của bệnh nhân.
+    @TenBN NVARCHAR(20) - Tên của bệnh nhân.
+    @GioiTinhBN NCHAR(3) - Giới tính của bệnh nhân.
+    @NgaySinhBN DATE - Ngày sinh của bệnh nhân.
+    @Email VARCHAR(50) - Địa chỉ email của bệnh nhân.
+    @SDT CHAR(10) - Số điện thoại của bệnh nhân.
+    @SoNha NVARCHAR(20) - Số nhà của địa chỉ bệnh nhân.
+    @Duong NVARCHAR(50) - Tên đường của địa chỉ bệnh nhân.
+    @Quan NVARCHAR(30) - Quận của địa chỉ bệnh nhân.
+    @ThanhPho NVARCHAR(30) - Thành phố của địa chỉ bệnh nhân.
     
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
 
@@ -98,18 +98,17 @@ END;
     Mô tả: Thủ tục lưu trữ này được sử dụng để cập nhật thông tin bệnh nhân trong bảng 'BenhNhan'.
     
     Tham số:
-        @MaBN INT - ID duy nhất để xác định bệnh nhân.
-        @HoBN NVARCHAR(20) - Họ của bệnh nhân.
-        @TenDemBN NVARCHAR(20) - Tên đệm của bệnh nhân.
-        @TenBN NVARCHAR(20) - Tên của bệnh nhân.
-        @GioiTinhBN NCHAR(3) - Giới tính của bệnh nhân.
-        @NgaySinhBN DATE - Ngày sinh của bệnh nhân.
-        @Email VARCHAR(50) - Địa chỉ email của bệnh nhân.
-        @SDT CHAR(10) - Số điện thoại của bệnh nhân.
-        @SoNha NVARCHAR(20) - Số nhà của địa chỉ bệnh nhân.
-        @Duong NVARCHAR(50) - Tên đường của địa chỉ bệnh nhân.
-        @Quan NVARCHAR(30) - Quận của địa chỉ bệnh nhân.
-        @ThanhPho NVARCHAR(30) - Thành phố của địa chỉ bệnh nhân.
+    @HoBN NVARCHAR(20) - Họ của bệnh nhân.
+    @TenDemBN NVARCHAR(20) - Tên đệm của bệnh nhân.
+    @TenBN NVARCHAR(20) - Tên của bệnh nhân.
+    @GioiTinhBN NCHAR(3) - Giới tính của bệnh nhân.
+    @NgaySinhBN DATE - Ngày sinh của bệnh nhân.
+    @Email VARCHAR(50) - Địa chỉ email của bệnh nhân.
+    @SDT CHAR(10) - Số điện thoại của bệnh nhân.
+    @SoNha NVARCHAR(20) - Số nhà của địa chỉ bệnh nhân.
+    @Duong NVARCHAR(50) - Tên đường của địa chỉ bệnh nhân.
+    @Quan NVARCHAR(30) - Quận của địa chỉ bệnh nhân.
+    @ThanhPho NVARCHAR(30) - Thành phố của địa chỉ bệnh nhân.
     
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
 
@@ -140,7 +139,7 @@ END;
     Mô tả: Thủ tục lưu trữ này được sử dụng để xóa thông tin bệnh nhân khỏi bảng 'BenhNhan'.
     
     Tham số:
-        @MaBN INT - ID duy nhất để xác định bệnh nhân.
+    @MaBN INT - ID duy nhất để xác định bệnh nhân.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
 
@@ -158,7 +157,7 @@ END;
     Mô tả: Thủ tục lưu trữ này truy vấn thông tin về các phòng chứa một thiết bị cụ thể dựa trên tên thiết bị.
     
     Tham số:
-        @TenThietBi NVARCHAR(100) - Tên của thiết bị cần tìm.
+    @TenThietBi NVARCHAR(100) - Tên của thiết bị cần tìm.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
 
@@ -181,7 +180,7 @@ EXEC proc_thietbi @TenThietBi = N'Camera'
     Mô tả: Thủ tục lưu trữ này tìm kiếm thuốc trong bảng 'Thuoc' dựa trên tên thuốc được cung cấp.
     
     Tham số:
-        @TenThuoc NVARCHAR(255) - Tên thuốc cần tìm kiếm
+    @TenThuoc NVARCHAR(255) - Tên thuốc cần tìm kiếm
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
 
@@ -218,8 +217,7 @@ END;
     
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
 
-CREATE FUNCTION fn_TinhTrungBinhGiaThuoc
-()
+CREATE FUNCTION fn_TinhTrungBinhGiaThuoc()
 RETURNS DECIMAL(18, 2)
 AS
 BEGIN
@@ -234,15 +232,14 @@ END;
 SELECT dbo.fn_TinhTrungBinhGiaThuoc() AS TrungBinhGiaThuoc;
 EXEC proc_TinhDoanhThu;
 
-
 /*---------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
     Function: fn_TinhDoanhThuTrungBinhThang
     Mô tả: Hàm này tính trung bình doanh thu từ việc bán thuốc trong một tháng cụ thể.
     
     Tham số:
-        @Thang INT - Tháng cần tính toán.
-        @Nam INT - Năm cần tính toán.
+    @Thang INT - Tháng cần tính toán.
+    @Nam INT - Năm cần tính toán.
     
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
 

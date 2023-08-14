@@ -185,6 +185,7 @@ BEGIN
 END;
 
 /*---------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
    TRIGGER KIỂM TRA TRẠNG THÁI LỊCH KHÁM (tr_TrangThai)
    
    Mô tả: Trigger này đảm bảo rằng chỉ các giá trị trạng thái hợp lệ (Đã khám, Đang chờ, Hủy lịch) được chèn hoặc cập nhật vào bảng LichKham.
@@ -214,6 +215,7 @@ BEGIN
 END;
 
 /*---------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
    TRIGGER KIỂM TRA NGÀY ĐẶT LỊCH KHÁM (tr_NgayDatLich)
    
    Mô tả: Trigger này đảm bảo rằng ngày bệnh nhân đặt lịch khám không được nhỏ hơn ngày hôm nay.
@@ -245,6 +247,7 @@ BEGIN
 END;
 
 /*---------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
    TRIGGER KIỂM TRA NGÀY NHẬP THUỐC (tr_NgayNhapThuoc)
    
    Mô tả: Trigger này đảm bảo rằng ngày nhập thuốc không được lớn hơn ngày hiện tại.
