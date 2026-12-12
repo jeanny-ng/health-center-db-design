@@ -13,7 +13,7 @@ The project emphasizes practical database engineering concepts, including Entity
 | Database Management System | Microsoft SQL Server |
 | Database Design | Entity-Relationship Diagram (ERD), Relational Data Modeling |
 | Database Normalization | First Normal Form (1NF), Second Normal Form (2NF), Third Normal Form (3NF) |
-| Querying | SQL, Joins, Subqueries, Aggregate Functions, CTEs |
+| Querying | SQL, Joins, Subqueries, Aggregate Functions |
 | Performance Optimization | Database Indexing, Query Optimization |
 | Database Automation | Stored Procedures, Triggers |
 | Data Integrity | Primary Keys, Foreign Keys, Constraints, Transactions |
