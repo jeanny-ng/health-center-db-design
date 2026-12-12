@@ -69,7 +69,7 @@ Technical considerations include:
 Developed SQL queries to retrieve, manipulate, and analyze healthcare-related information.
 
 SQL techniques include:
-- INNER JOIN, LEFT JOIN, and other relational joins.
+- INNER JOIN and other relational joins.
 - Nested queries and correlated subqueries.
 - Aggregate functions and GROUP BY operations.
 - Conditional expressions using CASE WHEN.
