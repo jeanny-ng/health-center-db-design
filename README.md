@@ -116,7 +116,7 @@ The logging mechanism improves database traceability and provides visibility int
 The repository contains the database design diagram, SQL scripts for database creation and configuration, and implementations of various database management functionalities.
 
 ```text
-Health-Center-Database/
+health-center-db-design/
 │
 ├── README.md
 ├── health-centre-erd.png
