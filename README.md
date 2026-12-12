@@ -31,9 +31,7 @@ The Entity-Relationship Diagram (ERD) illustrates:
 
 ### Entity-Relationship Diagram
 
-<!-- Replace the image path with your actual ERD file -->
-
-![Health Center Database ERD](docs/health-center-erd.png)
+![Health Center Database ERD](health-centre-erd.png)
 
 ### Database Design Principles
 
