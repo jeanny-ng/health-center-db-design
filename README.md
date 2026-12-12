@@ -72,8 +72,6 @@ SQL techniques include:
 - INNER JOIN, LEFT JOIN, and other relational joins.
 - Nested queries and correlated subqueries.
 - Aggregate functions and GROUP BY operations.
-- Common Table Expressions (CTEs).
-- Window functions.
 - Conditional expressions using CASE WHEN.
 - Data filtering, sorting, and grouping.
 
