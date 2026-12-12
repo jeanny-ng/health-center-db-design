@@ -113,26 +113,36 @@ The logging mechanism improves database traceability and provides visibility int
 
 ## Project Structure
 
+The repository contains the database design diagram, SQL scripts for database creation and configuration, and implementations of various database management functionalities.
+
 ```text
 Health-Center-Database/
 │
-├── docs/
-│   ├── health-center-erd.png
-│   └── database-design.png
+├── README.md
+├── health-centre-erd.png
 │
-├── sql/
-│   ├── 01_database_creation.sql
-│   ├── 02_table_creation.sql
-│   ├── 03_constraints.sql
-│   ├── 04_normalization.sql
-│   ├── 05_indexing.sql
-│   ├── 06_queries.sql
-│   ├── 07_stored_procedures.sql
-│   ├── 08_triggers.sql
-│   └── 09_logging.sql
-│
-└── README.md
+├── healthcenter-drop-all-objects.sql
+├── healthcenter-create-tables.sql
+├── healthcenter-insert-data.sql
+├── healthcenter-index.sql
+├── healthcenter-query-and-trigger.sql
+├── healthcenter-store-procedure.sql
+└── healthcenter-log.sql
 ```
+
+### File Descriptions
+
+| File | Description |
+|---|---|
+| `README.md` | Project documentation, database architecture, and technical implementations. |
+| `health-centre-erd.png` | Entity-Relationship Diagram illustrating database entities, attributes, and relationships. |
+| `healthcenter-drop-all-objects.sql` | SQL script for removing existing database objects. |
+| `healthcenter-create-tables.sql` | Creates database tables, primary keys, foreign keys, and constraints. |
+| `healthcenter-insert-data.sql` | Populates database tables with sample healthcare-related records. |
+| `healthcenter-index.sql` | Implements database indexing strategies to improve query performance. |
+| `healthcenter-query-and-trigger.sql` | Contains SQL queries and database triggers for data retrieval and automated operations. |
+| `healthcenter-store-procedure.sql` | Implements stored procedures for reusable database operations. |
+| `healthcenter-log.sql` | Implements database logging mechanisms to track data modifications and maintain audit records. |
 
 *The directory structure above is a suggested organization and should be adjusted to match the actual repository.*
 
